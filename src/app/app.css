@@ -129,6 +129,46 @@ header.topbar {
   box-shadow: 0 24px 56px rgba(23, 81, 37, 0.28);
 }
 
+
+.fb-icon {
+  width: 3em;
+  height: 3em;
+}
+
+.fb-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.address-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: inherit;
+  flex-wrap: nowrap;
+}
+
+.address-icon {
+  width: 3em;
+  height: 3em;
+  display: block;
+}
+
+.phone-icon {
+  width: 3em;
+  height: 3em;
+  display: inline-block; 
+}
+
+.phone-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 main {
   padding: 3rem 2rem 4rem;
 }
